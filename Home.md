@@ -1,0 +1,1 @@
+hoş geldin şimdi bak
